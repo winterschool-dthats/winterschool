@@ -1,0 +1,45 @@
+title: Winter School
+email: ''
+description: >-
+  An academic Winter School bringing together researchers and students for
+  focused learning, discussion, and collaboration.
+url: "https://winterschool-dthats.github.io"
+baseurl: "/winterschool"
+lang: en
+timezone: Europe/Berlin
+remote_theme: "DigitaleGesellschaft/jekyll-theme-conference@v5.5.0"
+plugins:
+  - jekyll-include-cache
+
+conference:
+  lang: en
+  # The theme accepts a UTC offset. +01:00 is Central European Time in winter.
+  tz: "+01:00"
+
+collections:
+  talks:
+    output: true
+    permalink: /:collection/:title/
+  speakers:
+    output: true
+    permalink: /:collection/:title/
+  rooms:
+    output: true
+    permalink: /:collection/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+  - scope:
+      path: ""
+      type: speakers
+    values:
+      layout: speaker
+  - scope:
+      path: ""
+      type: rooms
+    values:
+      layout: room
