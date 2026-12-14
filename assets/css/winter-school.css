@@ -9,6 +9,7 @@
 
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 body { color: var(--winter-ink); background: var(--winter-snow); }
+.snowfall-canvas { position: fixed; z-index: 1020; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 h1, h2, h3, h4, h5, h6 { color: var(--winter-navy); }
 a, a.theme-link { color: var(--winter-navy); }
 a:hover { color: #0e2946; }
@@ -54,6 +55,19 @@ a:hover { color: #0e2946; }
 .footer .footer-home { font: 700 1.1rem 'Montserrat', sans-serif; }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover, .copyright a:hover { color: var(--winter-ice); }
+.footer-identity { margin-bottom: 1.35rem; }
+.footer-title { margin: 0 0 .45rem; color: #fff; font: 700 clamp(1.25rem, 3vw, 1.65rem)/1.3 'Montserrat', sans-serif; }
+.footer-organiser { color: #d7e6f2; font-size: .9rem; line-height: 1.55; }
+.footer-partners { width: min(100%, 1180px); margin: 0 auto; padding: .8rem 1rem; border: 1px solid rgba(255,255,255,.55); border-radius: .65rem; background: #fff; }
+.footer-partners-image { display: none; width: 100%; height: auto; }
+.footer-partners.has-image .footer-partners-image { display: block; }
+.footer-partners.has-image .footer-partners-placeholder { display: none; }
+.footer-partners-placeholder { display: flex; min-height: 5rem; align-items: center; justify-content: center; color: var(--winter-muted); font: 600 .95rem 'Montserrat', sans-serif; }
+.footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem 1.4rem; margin-top: 1.4rem !important; margin-bottom: 1.1rem !important; padding: 0; }
+.footer .footer-links .list-inline-item { margin: 0; }
+.footer .footer-links a { color: #fff; font-size: .9rem; text-decoration: none; }
+.footer .footer-links a:hover, .footer .footer-links a:focus { color: var(--winter-ice); text-decoration: underline; text-underline-offset: .18em; }
+.footer .copyright { color: #d7e6f2; font-size: .78rem; }
 .venue-eyebrow { color: var(--winter-ice); font: 700 .8rem 'Montserrat', sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .venue-section .section-heading { overflow-wrap: anywhere; }
 .venue-subtitle { color: var(--winter-ice); font: 600 1.15rem 'Montserrat', sans-serif; }
@@ -237,4 +251,5 @@ a:hover { color: #0e2946; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; }
+  .snowfall-canvas { display: none !important; }
 }

@@ -16,6 +16,7 @@
   <script defer src="assets/fontawesome/js/all.min.js"></script>
 </head>
 <body>
+  <canvas id="snowfall-canvas" class="snowfall-canvas" aria-hidden="true"></canvas>
   <header id="header" class="header fixed-top">
     <div class="branding">
       <div class="container-fluid">
@@ -283,16 +284,25 @@
 
   <footer class="footer py-5 theme-bg-primary">
     <div class="container text-center">
-      <a class="footer-home" href="#hero-block">Winter School</a>
+      <div class="footer-identity">
+        <h2 class="footer-title">DT-HATS Winter School 2027</h2>
+        <p class="footer-organiser mb-0">Organised by the University of Stuttgart<br>Institute of Aerospace Thermodynamics (ITLR)</p>
+      </div>
+      <div id="footer-partners" class="footer-partners" aria-label="Partner and funding logos">
+        <img class="footer-partners-image" src="assets/images/logos/partners.png" alt="Partner institutes, companies, and European funding organisations">
+        <div class="footer-partners-placeholder">Partner and funding logos</div>
+      </div>
       <ul class="footer-links list-inline mx-auto my-4">
         <li class="list-inline-item"><a href="#about-section">About</a></li>
         <li class="list-inline-item"><a href="#programme-section">Programme</a></li>
         <li class="list-inline-item"><a href="#venue-section">Venue</a></li>
-        <li class="list-inline-item"><a href="#travel-section">Travel</a></li>
+        <li class="list-inline-item"><a href="#transport-section">Getting Around</a></li>
+        <li class="list-inline-item"><a href="#accommodation-section">Accommodation</a></li>
+        <li class="list-inline-item"><a href="#explore-section">Explore Stuttgart</a></li>
         <li class="list-inline-item"><a href="#faq-section">FAQ</a></li>
         <li class="list-inline-item"><a href="#contact-section">Contact</a></li>
       </ul>
-      <small class="copyright">Template by <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="noopener noreferrer">Xiaoying Riley / 3rd Wave Media</a>. <a href="https://github.com/xriley/DevConf-Theme" target="_blank" rel="noopener noreferrer">DevConf template source</a>.</small>
+      <small class="copyright">&copy; 2027 DT-HATS Winter School &middot; University of Stuttgart</small>
     </div>
   </footer>
 
@@ -307,5 +317,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="assets/js/accommodation.js"></script>
   <script src="assets/js/stuttgart-places.js"></script>
+  <script src="assets/js/footer.js"></script>
+  <script src="assets/js/snowfall.js"></script>
 </body>
 </html>
