@@ -12,6 +12,11 @@ body { color: var(--winter-ink); background: var(--winter-snow); }
 h1, h2, h3, h4, h5, h6 { color: var(--winter-navy); }
 a, a.theme-link { color: var(--winter-navy); }
 a:hover { color: #0e2946; }
+.winter-brand-mark {
+  width: 2.25rem;
+  height: 2.25rem;
+  object-fit: contain;
+}
 .header-shrink, .header-has-bg { background: var(--winter-navy); }
 .navbar-nav .nav-link { color: #fff; }
 .dropdown-menu { border-color: var(--winter-border); box-shadow: 0 .5rem 1.5rem rgba(23,59,99,.12); }
