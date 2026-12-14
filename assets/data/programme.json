@@ -1,0 +1,100 @@
+{
+  "eventTitle": "Winter School 2027",
+  "dateRange": {
+    "start": "2027-01-31",
+    "end": "2027-02-05"
+  },
+  "categories": [
+    { "id": "technical-modules", "label": "Technical Modules", "color": "#43cbd0" },
+    { "id": "lectures", "label": "Lectures", "color": "#ee9cab" },
+    { "id": "workshops-problem-solving", "label": "Workshops / Problem Solving", "color": "#4cae91" },
+    { "id": "meetings-discussions", "label": "Meetings and Discussions", "color": "#f07835" },
+    { "id": "breaks-meals", "label": "Breaks and Meals", "color": "#9ba9b7" },
+    { "id": "excursions-social", "label": "Excursions and Social Activities", "color": "#8a9db3" },
+    { "id": "transferable-skills", "label": "Transferable Skills", "color": "#e4d76f" }
+  ],
+  "days": [
+    {
+      "date": "2027-01-31",
+      "weekday": "Sunday",
+      "sessions": [
+        {
+          "id": "sun-welcome-dinner",
+          "title": "Welcome Dinner/Drinks",
+          "startTime": null,
+          "endTime": null,
+          "category": "excursions-social",
+          "timingNote": "The source shows this activity without a time."
+        }
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "weekday": "Monday",
+      "sessions": [
+        { "id": "mon-tm1", "title": "TM1 - Bosch H2 Technologies FIXED D", "startTime": "09:00", "endTime": "10:30", "category": "technical-modules" },
+        { "id": "mon-coffee-am", "title": "Coffee Break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals" },
+        { "id": "mon-tm3", "title": "TM3 - Dumarey: Heavy Duty Lecture", "startTime": "10:50", "endTime": "12:20", "category": "lectures" },
+        { "id": "mon-lunch", "title": "LUNCH", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals" },
+        { "id": "mon-project-update-1", "title": "DC Project Update", "startTime": "14:00", "endTime": "15:30", "category": "meetings-discussions", "track": "project-updates" },
+        { "id": "mon-coffee-pm", "title": "Coffee Break", "startTime": "15:30", "endTime": "15:45", "category": "breaks-meals" },
+        { "id": "mon-project-update-2", "title": "DC Project Update", "startTime": "15:45", "endTime": "17:15", "category": "meetings-discussions", "track": "project-updates" },
+        { "id": "mon-informal-dinner", "title": "Informal Dinner", "startTime": null, "endTime": null, "category": "excursions-social", "timingNote": "The source shows this activity without a time." }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "weekday": "Tuesday",
+      "sessions": [
+        { "id": "tue-tm2-part-1", "title": "TM2 - Ammonia modeling, spray and combustion (IFPEN)", "startTime": "09:00", "endTime": "10:30", "category": "technical-modules" },
+        { "id": "tue-coffee-am", "title": "Coffee Break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals" },
+        { "id": "tue-tm2-part-2", "title": "TM2 - Ammonia modeling, spray and combustion (IFPEN)", "startTime": "10:50", "endTime": "11:35", "category": "technical-modules" },
+        { "id": "tue-tm4-toyota", "title": "TM4 - Toyota: Synergy of Modelling", "startTime": "11:35", "endTime": "12:20", "category": "technical-modules" },
+        { "id": "tue-lunch", "title": "LUNCH", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals" },
+        { "id": "tue-tm4-carnot", "title": "TM4 - CARNOT: Synergy of Modelling", "startTime": "14:00", "endTime": "14:45", "category": "technical-modules" },
+        { "id": "tue-supervisory-board", "title": "Supervisory Board Meeting", "startTime": "14:45", "endTime": "15:30", "category": "meetings-discussions" },
+        { "id": "tue-coffee-pm", "title": "Coffee Break", "startTime": "15:30", "endTime": "15:45", "category": "breaks-meals" },
+        { "id": "tue-dcs-discussion", "title": "DCs Discussion by WPs, 1 hour", "startTime": "15:45", "endTime": "16:45", "category": "meetings-discussions" },
+        { "id": "tue-informal-discussion", "title": "Informal Discussion, 30 minutes", "startTime": "16:45", "endTime": "17:15", "category": "meetings-discussions" }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "weekday": "Wednesday",
+      "sessions": [
+        { "id": "wed-tm5", "title": "TM5: Marine propulsion (WinGD)", "startTime": "09:00", "endTime": "10:30", "category": "technical-modules" },
+        { "id": "wed-coffee-am", "title": "Coffee Break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals" },
+        { "id": "wed-industry-experts", "title": "Industry experts Lecture: Daimler Trucks", "startTime": "10:50", "endTime": "12:20", "category": "lectures" },
+        { "id": "wed-lunch", "title": "LUNCH", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals" },
+        { "id": "wed-daimler-excursion", "title": "Excursion Daimler factory", "startTime": "14:00", "endTime": "17:15", "category": "excursions-social" }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "weekday": "Thursday",
+      "sessions": [
+        { "id": "thu-tm3-wlo", "title": "TM3 - WLO: Heavy Duty Lecture", "startTime": "09:00", "endTime": "10:30", "category": "lectures" },
+        { "id": "thu-coffee-am", "title": "Coffee Break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals" },
+        { "id": "thu-tm6-airbus", "title": "TM6 - Airbus: H2 propulsion and storage in aviation", "startTime": "10:50", "endTime": "12:20", "category": "technical-modules" },
+        { "id": "thu-lunch", "title": "LUNCH", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals" },
+        { "id": "thu-argonne", "title": "ARGONNE: High-fidelity modelling of carbon-less fuel injection and combustion", "startTime": "14:00", "endTime": "14:45", "category": "technical-modules" },
+        { "id": "thu-problem-solving-1", "title": "Problem Solving Session", "startTime": "14:45", "endTime": "15:30", "category": "workshops-problem-solving" },
+        { "id": "thu-coffee-pm", "title": "Coffee Break", "startTime": "15:30", "endTime": "15:45", "category": "breaks-meals" },
+        { "id": "thu-problem-solving-2", "title": "Problem Solving Session", "startTime": "15:45", "endTime": "17:15", "category": "workshops-problem-solving" },
+        { "id": "thu-network-dinner", "title": "Network dinner", "startTime": null, "endTime": null, "category": "excursions-social", "timingNote": "The source shows this activity without a time." }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "weekday": "Friday",
+      "sessions": [
+        { "id": "fri-transferable-skills-am", "title": "Transferable skills course from USTUTT - GRADUS", "startTime": "09:00", "endTime": "10:30", "category": "transferable-skills" },
+        { "id": "fri-coffee", "title": "Coffee Break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals" },
+        { "id": "fri-transferable-skills-pm", "title": "Transferable skills course from USTUTT - GRADUS", "startTime": "10:50", "endTime": "12:20", "category": "transferable-skills" },
+        { "id": "fri-lunch", "title": "LUNCH", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals" },
+        { "id": "fri-museum-transport", "title": "Travel to Museum by public transport", "startTime": "14:00", "endTime": "14:45", "category": "excursions-social" },
+        { "id": "fri-mercedes-museum", "title": "Mercedes Museum Visit", "startTime": "14:45", "endTime": "17:15", "category": "excursions-social" }
+      ]
+    }
+  ]
+}

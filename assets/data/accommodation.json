@@ -1,0 +1,67 @@
+{
+  "title": "Accommodation",
+  "intro": "We recommend the following accommodation options for participants attending the Winter School. The hotels are located in Stuttgart-Vaihingen or the city centre, with different levels of convenience for reaching the venue.",
+  "groups": [
+    {
+      "title": "Hotels in Stuttgart",
+      "hotels": [
+        {
+          "id": "romerhof",
+          "name": "Hotel & Appartements Römerhof",
+          "address": "Robert-Leicht-Straße 93, 70563 Stuttgart",
+          "description": "Within walking distance of the Winter School venue.",
+          "website": "https://roemerhof-kulinarium.de/roemerhof/hotel-appartements",
+          "image": "",
+          "coordinates": { "lat": 48.73874, "lng": 9.10674 }
+        },
+        {
+          "id": "niu-kettle",
+          "name": "Holiday Inn – the niu, Kettle Stuttgart Vaihingen",
+          "address": "Kupferstraße 3, 70565 Stuttgart",
+          "description": "Located close to Stuttgart-Vaihingen station.",
+          "website": "https://the.niu.de/hotels/deutschland/stuttgart/the-niu-kettle",
+          "image": "",
+          "coordinates": { "lat": 48.7279, "lng": 9.11877 }
+        },
+        {
+          "id": "ibis-styles",
+          "name": "ibis Styles Stuttgart Vaihingen",
+          "address": "Ruppmannstraße 20, 70565 Stuttgart",
+          "description": "Located close to Stuttgart-Vaihingen station.",
+          "website": "https://all.accor.com/hotel/A6Q4/index.en.shtml",
+          "image": "",
+          "coordinates": { "lat": 48.726857, "lng": 9.116758 }
+        },
+        {
+          "id": "pullman-fontana",
+          "name": "Pullman Stuttgart Fontana",
+          "address": "Vollmoellerstraße 5, 70563 Stuttgart",
+          "description": "Located close to Stuttgart-Vaihingen station.",
+          "website": "https://all.accor.com/hotel/5425/index.en.shtml",
+          "image": "",
+          "coordinates": { "lat": 48.726618, "lng": 9.111672 }
+        }
+      ]
+    },
+    {
+      "title": "Hotels in Stuttgart city centre",
+      "hotels": [
+        {
+          "id": "motel-one-hbf",
+          "name": "Motel One Stuttgart-Hauptbahnhof",
+          "address": "Kriegsbergstraße 32, 70174 Stuttgart",
+          "description": "Convenient for participants who prefer to stay close to Stuttgart's main railway station and city centre.",
+          "website": "https://www.motel-one.com/",
+          "image": "",
+          "coordinates": { "lat": 48.78433, "lng": 9.17723 }
+        }
+      ]
+    }
+  ],
+  "venue": {
+    "name": "IBZ University of Stuttgart",
+    "address": "Robert-Leicht-Straße 161, 70569 Stuttgart",
+    "coordinates": { "lat": 48.744762, "lng": 9.110714 }
+  },
+  "bookingNote": "Accommodation should be arranged directly with the respective hotels. Rates and availability may vary."
+}

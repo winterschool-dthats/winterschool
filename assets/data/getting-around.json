@@ -1,0 +1,53 @@
+{
+  "title": "Getting Around",
+  "subtitle": "Getting around Stuttgart during the Winter School.",
+  "description": "Stuttgart offers an extensive public transport network connecting the university campus, city centre and surrounding districts.",
+  "cards": [
+    {
+      "id": "public-transport",
+      "icon": "fa-bus",
+      "visualLabel": "City and regional connections",
+      "title": "Public transport",
+      "description": "Choose the rail or bus service that best fits your journey:",
+      "points": [
+        { "label": "U-Bahn (Stadtbahn)", "text": "Connects central Stuttgart with neighbourhoods across the city." },
+        { "label": "S-Bahn", "text": "Links the city with surrounding districts and regional destinations." },
+        { "label": "Local buses", "text": "Serve neighbourhood routes and complement the rail network." }
+      ]
+    },
+    {
+      "id": "tickets-fares",
+      "icon": "fa-ticket-alt",
+      "visualLabel": "Tickets and day tickets",
+      "title": "Tickets and fares",
+      "description": "Local transport tickets and day tickets are available. Fares and ticket validity depend on the journey and selected zones, so check VVS for current options and purchasing information.",
+      "link": {
+        "label": "Current VVS fares and ticket options",
+        "url": "https://www.vvs.de/en/tickets-and-subscriptions/purchase"
+      }
+    },
+    {
+      "id": "walking-cycling",
+      "icon": "fa-bicycle",
+      "visualLabel": "On foot or by bike",
+      "title": "Walking and cycling",
+      "description": "Walking is a practical way to explore central areas. Stuttgart also publishes cycle route information; route choice can matter on steeper journeys. For longer trips, cycling can be combined with public transport.",
+      "link": {
+        "label": "Stuttgart cycling routes",
+        "url": "https://www.stuttgart.de/en/leben/mobilitaet/fahrrad/radrouten"
+      }
+    },
+    {
+      "id": "journey-planning",
+      "icon": "fa-map-marked-alt",
+      "visualLabel": "Plan a journey",
+      "title": "Journey-planning tools",
+      "description": "Compare routes across public transport, walking and cycling, and check current departure information before you travel."
+    }
+  ],
+  "resources": [
+    { "label": "VVS", "url": "https://www.vvs.de/", "description": "Local transport and tickets" },
+    { "label": "DB Navigator", "url": "https://www.bahn.de/", "description": "Rail connections and tickets" },
+    { "label": "Google Maps", "url": "https://maps.google.com/", "description": "Maps and route planning" }
+  ]
+}
