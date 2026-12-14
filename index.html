@@ -87,6 +87,7 @@
       </div>
     </section>
 
+    <!--
     <section id="about-section" class="about-section section theme-bg-light">
       <div class="container">
         <h2 class="section-heading text-center mb-3">About the Winter School</h2>
@@ -103,7 +104,8 @@
         </div>
       </div>
     </section>
-
+-->
+    
     <section id="programme-section" class="schedule-section section">
       <div class="container">
         <h2 class="section-heading text-center mb-3">Programme</h2>
@@ -120,12 +122,13 @@
       </div>
     </section>
 
+    <!--
     <section id="speakers-section" class="speakers-section section theme-bg-light">
       <div class="container">
         <h2 class="section-heading text-center mb-3">Speakers and teaching team</h2>
         <p class="section-intro single-col-max mx-auto text-center mb-0">Information about contributors will be added after it is confirmed.</p>
       </div>
-    </section>
+    </section> -->
 
     <section id="venue-section" class="venue-section section theme-bg-primary text-white">
       <div class="container">
@@ -220,22 +223,15 @@
       </div>
     </section>
 
-    <section id="travel-section" class="section">
-      <div class="container">
-        <h2 class="section-heading text-center mb-3">Travel information</h2>
-        <p class="section-intro single-col-max mx-auto text-center">Information for reaching Stuttgart and the venue will be published here.</p>
-        <div class="winter-placeholder single-col-max mx-auto text-center"><i class="fas fa-train mb-3" aria-hidden="true"></i><p class="mb-0">Travel details to be announced.</p></div>
-      </div>
-    </section>
-
     <section id="explore-section" class="section theme-bg-light">
       <div class="container">
-        <h2 class="section-heading text-center mb-3">Explore Stuttgart</h2>
-        <p class="section-intro single-col-max mx-auto text-center">Visitor information and local recommendations will be added here.</p>
-        <div class="winter-placeholder single-col-max mx-auto text-center"><i class="fas fa-map-marked-alt mb-3" aria-hidden="true"></i><p class="mb-0">City guide to be announced.</p></div>
+        <div id="stuttgart-places-app" class="stuttgart-places-app" aria-live="polite">
+          <p class="stuttgart-places-loading" role="status">Loading places to explore&hellip;</p>
+        </div>
       </div>
     </section>
 
+    <!--
     <section id="faq-section" class="section">
       <div class="container">
         <h2 class="section-heading text-center mb-3">Frequently asked questions</h2>
@@ -243,19 +239,44 @@
         <div class="winter-placeholder single-col-max mx-auto text-center"><i class="far fa-question-circle mb-3" aria-hidden="true"></i><p class="mb-0">FAQ content to be announced.</p></div>
       </div>
     </section>
+-->
 
     <section id="contact-section" class="section theme-bg-light">
       <div class="container text-center">
-        <h2 class="section-heading mb-3">Contact</h2>
-        <p class="section-intro single-col-max mx-auto">Contact details for the organizing team will be published here.</p>
-        <div class="winter-placeholder single-col-max mx-auto"><i class="far fa-envelope mb-3" aria-hidden="true"></i><p class="mb-0">Contact information to be announced.</p></div>
+        <h2 class="section-heading mb-3">Get in touch</h2>
+        <p class="section-intro single-col-max mx-auto mb-3">Have questions about the DT-HATS Winter School 2027? Feel free to reach out to our organising team.</p>
+        <a class="contact-email-link" href="mailto:specificemail@email.com?subject=DT-HATS%20Winter%20School%202027%20%E2%80%93%20Enquiry">
+          <i class="far fa-envelope" aria-hidden="true"></i>
+          <span>winterschool@itlr.uni-stuttgart.de</span>
+        </a>
+        <p class="contact-closing mb-0">We look forward to hearing from you.</p>
       </div>
     </section>
 
-    <section id="sponsors-section" class="sponsors-section section">
-      <div class="container text-center">
-        <h2 class="section-heading mb-3">Organizing institutions and sponsors</h2>
-        <p class="section-intro single-col-max mx-auto">Organizers, partners, and sponsors will be listed here once confirmed.</p>
+    <section id="sponsors-section" class="sponsors-section section theme-bg-light">
+      <div class="container">
+        <h2 class="section-heading text-center mb-4">Organised and supported by</h2>
+        <div class="row g-4">
+          <div class="col-12 col-lg-6">
+            <div class="institution-logo-group h-100">
+              <h3 class="institution-logo-heading">Organised by</h3>
+              <div class="row g-3">
+                <div class="col-12 col-sm-6"><div class="institution-logo-tile"><img src="assets/images/logos/uni.jpg" alt="University of Stuttgart official logo placeholder"></div></div>
+                <div class="col-12 col-sm-6"><div class="institution-logo-tile"><img src="assets/images/logos/itlr.png" alt="Institute of Aerospace Thermodynamics official logo placeholder"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="institution-logo-group h-100">
+              <h3 class="institution-logo-heading">Funding and European support</h3>
+              <div class="row g-3">
+                <div class="col-12 col-sm-6"><div class="institution-logo-tile"><img src="assets/images/logos/mcsa-logo-kafel.jpg" alt="Marie Skłodowska-Curie Actions official logo placeholder"></div></div>
+                <div class="col-12 col-sm-6"><div class="institution-logo-tile"><img src="assets/images/logos/EU.png" alt="European Union emblem placeholder"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Add the official DT-HATS / MSCA funding acknowledgement here once its wording is provided. -->
       </div>
     </section>
   </main>
@@ -285,5 +306,6 @@
   <script src="assets/js/getting-around.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="assets/js/accommodation.js"></script>
+  <script src="assets/js/stuttgart-places.js"></script>
 </body>
 </html>

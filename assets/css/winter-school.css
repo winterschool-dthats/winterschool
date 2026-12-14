@@ -135,6 +135,30 @@ a:hover { color: #0e2946; }
 .accommodation-map-marker > span { transform: rotate(45deg); }
 .accommodation-booking-note { margin-top: 1.25rem; padding: .9rem 1rem; border-left: 3px solid var(--winter-ice); border-radius: .35rem; background: #eaf4fb; color: var(--winter-muted); font-size: .9rem; }
 .accommodation-booking-note i { color: var(--winter-navy); }
+.stuttgart-places-app { max-width: 62rem; margin: 0 auto; }
+.stuttgart-places-loading, .stuttgart-places-error { max-width: 46rem; margin: 0 auto; padding: 1rem 1.25rem; border: 1px solid var(--winter-border); border-radius: .6rem; background: #fff; color: var(--winter-muted); text-align: center; }
+.stuttgart-places-error { border-color: #e3b7bd; color: #842029; background: #fff6f6; }
+.stuttgart-places-app > .row { --bs-gutter-y: 1.25rem; }
+.stuttgart-place-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--winter-border); border-radius: .7rem; background: #fff; box-shadow: 0 .25rem .85rem rgba(23,59,99,.06); }
+.stuttgart-place-image-frame { overflow: hidden; width: 100%; aspect-ratio: 16 / 9; border-radius: .65rem .65rem 0 0; background: linear-gradient(135deg, #eaf4fb, #f8fbfe); }
+.stuttgart-place-image { display: block; width: 100%; height: 100%; object-fit: cover; }
+.stuttgart-place-image-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .55rem; color: var(--winter-muted); font-size: .82rem; }
+.stuttgart-place-image-placeholder i { color: #527fa6; font-size: 2rem; }
+.stuttgart-place-card-body { display: flex; flex: 1; flex-direction: column; padding: 1rem 1.15rem 1.1rem; }
+.stuttgart-place-name { margin: 0 0 .5rem; color: var(--winter-navy); font: 700 1.08rem/1.35 'Montserrat', sans-serif; }
+.stuttgart-place-description { margin: 0 0 .9rem; color: var(--winter-muted); font-size: .91rem; line-height: 1.5; }
+.stuttgart-place-link { align-self: flex-start; color: var(--winter-navy); font-size: .84rem; font-weight: 700; text-decoration: underline; text-decoration-color: var(--winter-ice); text-underline-offset: .2em; }
+.stuttgart-place-link:hover, .stuttgart-place-link:focus { color: #0e2946; text-decoration-color: var(--winter-navy); }
+.stuttgart-places-note { margin-top: 1.35rem; padding-top: .9rem; border-top: 1px solid var(--winter-border); color: var(--winter-muted); font-size: .85rem; }
+.contact-email-link { display: inline-flex; align-items: center; gap: .65rem; color: var(--winter-navy); font: 700 clamp(1.05rem, 2.5vw, 1.3rem) 'Montserrat', sans-serif; text-decoration: none; }
+.contact-email-link i { color: #6386a5; font-size: 1rem; }
+.contact-email-link:hover, .contact-email-link:focus { color: #0e2946; text-decoration: underline; text-underline-offset: .2em; }
+.contact-closing { margin-top: .75rem; color: var(--winter-muted); font-size: .9rem; }
+.sponsors-section { padding-top: 3rem; padding-bottom: 3rem; }
+.institution-logo-group { padding: 1rem; border: 1px solid var(--winter-border); border-radius: .7rem; background: rgba(255,255,255,.62); }
+.institution-logo-heading { margin: 0 0 .85rem; color: var(--winter-navy); font: 700 1rem 'Montserrat', sans-serif; }
+.institution-logo-tile { display: flex; min-height: 7rem; height: 100%; align-items: center; justify-content: center; padding: 1.1rem; border: 1px solid #e6eef4; border-radius: .55rem; background: #fff; }
+.institution-logo-tile img { display: block; width: 100%; max-width: 15rem; height: 4.5rem; object-fit: contain; }
 .programme-change-note { color: var(--winter-muted); font-size: .9rem; font-style: italic; }
 .programme-event-meta { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .programme-download a { display: inline-block; padding: .55rem .9rem; border: 1px solid var(--winter-border); border-radius: .45rem; color: var(--winter-navy); font-weight: 600; text-decoration: none; }

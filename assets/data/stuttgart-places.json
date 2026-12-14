@@ -1,0 +1,35 @@
+{
+  "title": "Explore Stuttgart",
+  "description": "Make the most of your free time during the Winter School. Here are a few places worth discovering in Stuttgart.",
+  "note": "The Mercedes-Benz Museum visit is already included in the Winter School programme.",
+  "places": [
+    {
+      "id": "schlossplatz",
+      "name": "Schlossplatz",
+      "description": "Discover Stuttgart's historic city centre, beautiful architecture and gardens.",
+      "image": "assets/images/stuttgart/schloss.jpg",
+      "website": "https://www.stuttgart-tourist.de/en/"
+    },
+    {
+      "id": "markthalle-stuttgart",
+      "name": "Markthalle Stuttgart",
+      "description": "Explore a historic market hall with regional and international food specialities.",
+      "image": "assets/images/stuttgart/market.webp",
+      "website": "https://www.markthalle-stuttgart.de/"
+    },
+    {
+      "id": "fernsehturm-stuttgart",
+      "name": "Fernsehturm Stuttgart",
+      "description": "Enjoy panoramic views of Stuttgart and the surrounding landscape.",
+      "image": "assets/images/stuttgart/tv.jpg",
+      "website": "https://www.fernsehturm-stuttgart.de/"
+    },
+    {
+      "id": "porsche-museum",
+      "name": "Porsche Museum",
+      "description": "Discover automotive engineering, design and motorsport heritage.",
+      "image": "assets/images/stuttgart/porche.jpg",
+      "website": "https://www.porsche.com/international/locations-and-contact/museum/"
+    }
+  ]
+}

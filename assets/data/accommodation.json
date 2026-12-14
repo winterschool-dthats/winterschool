@@ -11,7 +11,7 @@
           "address": "Robert-Leicht-Straße 93, 70563 Stuttgart",
           "description": "Within walking distance of the Winter School venue.",
           "website": "https://roemerhof-kulinarium.de/roemerhof/hotel-appartements",
-          "image": "",
+          "image": "assets/images/hotels/romerhof.jpg",
           "coordinates": { "lat": 48.73874, "lng": 9.10674 }
         },
         {
@@ -20,7 +20,7 @@
           "address": "Kupferstraße 3, 70565 Stuttgart",
           "description": "Located close to Stuttgart-Vaihingen station.",
           "website": "https://the.niu.de/hotels/deutschland/stuttgart/the-niu-kettle",
-          "image": "",
+          "image": "assets/images/hotels/holiday.jpg",
           "coordinates": { "lat": 48.7279, "lng": 9.11877 }
         },
         {
@@ -29,7 +29,7 @@
           "address": "Ruppmannstraße 20, 70565 Stuttgart",
           "description": "Located close to Stuttgart-Vaihingen station.",
           "website": "https://all.accor.com/hotel/A6Q4/index.en.shtml",
-          "image": "",
+          "image": "assets/images/hotels/ibis.webp",
           "coordinates": { "lat": 48.726857, "lng": 9.116758 }
         },
         {
@@ -38,7 +38,7 @@
           "address": "Vollmoellerstraße 5, 70563 Stuttgart",
           "description": "Located close to Stuttgart-Vaihingen station.",
           "website": "https://all.accor.com/hotel/5425/index.en.shtml",
-          "image": "",
+          "image": "assets/images/hotels/pullman.jpg",
           "coordinates": { "lat": 48.726618, "lng": 9.111672 }
         }
       ]
@@ -52,7 +52,7 @@
           "address": "Kriegsbergstraße 32, 70174 Stuttgart",
           "description": "Convenient for participants who prefer to stay close to Stuttgart's main railway station and city centre.",
           "website": "https://www.motel-one.com/",
-          "image": "",
+          "image": "assets/images/hotels/motelone.jpg",
           "coordinates": { "lat": 48.78433, "lng": 9.17723 }
         }
       ]
