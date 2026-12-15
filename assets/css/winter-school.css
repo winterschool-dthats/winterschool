@@ -190,6 +190,8 @@ a:hover { color: #0e2946; }
 .programme-day-tab:focus-visible { outline: 3px solid var(--winter-ice); outline-offset: 2px; }
 .programme-day-panel { padding: clamp(1rem, 3vw, 1.75rem); border: 1px solid var(--winter-border); border-radius: .75rem; background: rgba(255,255,255,.92); box-shadow: 0 .45rem 1.4rem rgba(23,59,99,.07); }
 .programme-day-heading { margin: 0 0 1.4rem; color: var(--winter-navy); font: 700 1.3rem 'Montserrat', sans-serif; }
+.programme-day-location { margin: -0.75rem 0 1.25rem; color: var(--winter-muted); font-size: .9rem; line-height: 1.5; overflow-wrap: anywhere; }
+.programme-day-location a { color: var(--winter-navy); text-decoration: underline; text-underline-offset: .15em; }
 .programme-timeline { padding-left: 4.65rem; }
 .programme-timeline-track { position: relative; min-height: 2rem; }
 .programme-hour-marker { position: absolute; z-index: 0; right: 0; left: 0; height: 1px; border-top: 1px dashed #dbe5ed; pointer-events: none; }
@@ -211,6 +213,7 @@ a:hover { color: #0e2946; }
 .programme-session-details { display: none; padding: .2rem .65rem .6rem; border-top: 1px solid rgba(23,59,99,.1); background: #fff; }
 .programme-session[open] { z-index: 50 !important; height: auto !important; min-height: var(--session-height, 3.5rem); overflow: visible; }
 .programme-session[open] .programme-session-summary { height: auto; min-height: 3.25rem; align-items: flex-start; }
+.programme-session[open] .programme-session-title { display: block; overflow: visible; -webkit-line-clamp: unset; }
 .programme-session[open] .programme-session-details { display: block; }
 .programme-category-card { background: #f7fbfe; background: color-mix(in srgb, var(--category-color) 13%, #fff); border-left-color: var(--category-color); }
 .programme-detail-line { margin: .4rem 0 0; font-size: .88rem; line-height: 1.45; }

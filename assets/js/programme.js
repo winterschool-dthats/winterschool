@@ -30,8 +30,12 @@
     const categoryIds = new Set(data.categories.map((category) => category.id));
     const sessionIds = new Set();
     data.days.forEach((day) => {
-      if (!day.date || !day.weekday || !Array.isArray(day.sessions)) {
-        throw new Error("A programme day is missing its date, weekday, or sessions list.");
+      if (!day.date || !day.weekday || !day.heading || !day.location || !Array.isArray(day.sessions)) {
+        throw new Error("A programme day is missing its date, weekday, heading, location, or sessions list.");
+      }
+      const actualWeekday = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: "UTC" }).format(new Date(`${day.date}T12:00:00Z`));
+      if (actualWeekday !== day.weekday) {
+        throw new Error(`The weekday does not match the date for ${day.date}.`);
       }
       day.sessions.forEach((session) => {
         if (!session.id || !session.title || !categoryIds.has(session.category) || sessionIds.has(session.id)) {
@@ -40,7 +44,8 @@
         sessionIds.add(session.id);
         const hasStart = session.startTime !== null && session.startTime !== undefined && session.startTime !== "";
         const hasEnd = session.endTime !== null && session.endTime !== undefined && session.endTime !== "";
-        if (hasStart !== hasEnd || (hasStart && (minutesFromTime(session.startTime) === null || minutesFromTime(session.endTime) === null || minutesFromTime(session.endTime) <= minutesFromTime(session.startTime)))) {
+        const hasTimeLabel = typeof session.timeLabel === "string" && session.timeLabel.trim() !== "";
+        if (hasStart !== hasEnd || (hasStart && (minutesFromTime(session.startTime) === null || minutesFromTime(session.endTime) === null || minutesFromTime(session.endTime) <= minutesFromTime(session.startTime))) || (!hasStart && !hasTimeLabel) || (hasTimeLabel && session.timeLabel !== "TBD" && minutesFromTime(session.timeLabel) === null)) {
           throw new Error(`Session ${session.id} has invalid start or end times.`);
         }
       });
@@ -95,12 +100,13 @@
     if (isTimed) {
       const time = document.createElement("span");
       time.className = "programme-session-time";
-      time.textContent = `${session.startTime}–${session.endTime}`;
+      time.textContent = `${session.startTime}\u2013${session.endTime}`;
       summary.appendChild(time);
     } else {
       const time = document.createElement("span");
       time.className = "programme-session-time programme-time-unspecified";
-      time.textContent = "Time to be confirmed";
+      time.textContent = session.timeLabel || "TBD";
+      if (session.timeLabel === "TBD") time.classList.add("programme-time-unspecified");
       summary.appendChild(time);
     }
     const title = document.createElement("span");
@@ -117,6 +123,7 @@
     appendOptionalDetail(details, "Speaker", session.speaker);
     appendOptionalDetail(details, "Affiliation", session.affiliation);
     appendOptionalDetail(details, "Location", session.location);
+    appendOptionalDetail(details, "Responsible", session.responsible);
     appendOptionalDetail(details, "Track", session.track);
     appendOptionalDetail(details, "Timing note", session.timingNote);
     if (!details.childElementCount) appendOptionalDetail(details, "Details", "No additional information is listed in the source.");
@@ -189,7 +196,7 @@
     return timeline;
   }
 
-  function buildDayPanel(day, index, categoriesById) {
+  function buildDayPanel(day, index, categoriesById, venue) {
     const panel = document.createElement("section");
     panel.id = `programme-panel-${index}`;
     panel.className = "programme-day-panel";
@@ -198,37 +205,57 @@
 
     const heading = document.createElement("h3");
     heading.className = "programme-day-heading";
-    heading.textContent = `${day.weekday}, ${formatDate(day.date, { day: "numeric", month: "long", year: "numeric" })}`;
+    heading.textContent = day.heading;
     panel.appendChild(heading);
+
+    const locationLine = document.createElement("p");
+    locationLine.className = "programme-day-location";
+    const locationLabel = document.createElement("strong");
+    locationLabel.textContent = "Location: ";
+    locationLine.appendChild(locationLabel);
+    if (day.location === "venue" && venue) {
+      const venueLink = document.createElement("a");
+      venueLink.href = venue.sectionUrl || "#venue-section";
+      venueLink.textContent = `${venue.name} \u2014 ${venue.address}`;
+      locationLine.appendChild(venueLink);
+    } else {
+      locationLine.appendChild(document.createTextNode(day.location));
+    }
+    panel.appendChild(locationLine);
 
     const timed = day.sessions.filter((session) => minutesFromTime(session.startTime) !== null && minutesFromTime(session.endTime) !== null);
     const untimed = day.sessions.filter((session) => minutesFromTime(session.startTime) === null || minutesFromTime(session.endTime) === null);
+    const singleTime = untimed.filter((session) => session.timeLabel && session.timeLabel !== "TBD");
+    const toBeConfirmed = untimed.filter((session) => !session.timeLabel || session.timeLabel === "TBD");
     if (timed.length) {
       panel.appendChild(buildTimeline(timed, categoriesById));
-    } else {
+    } else if (!singleTime.length && !toBeConfirmed.length) {
       const noTimes = document.createElement("p");
       noTimes.className = "programme-no-timed-sessions";
       noTimes.textContent = "No timed sessions are listed for this day.";
       panel.appendChild(noTimes);
     }
 
-    if (untimed.length) {
+    function appendSessionList(title, sessions) {
+      if (!sessions.length) return;
       const heading = document.createElement("h4");
       heading.className = "programme-untimed-heading";
-      heading.textContent = "Time to be confirmed";
+      heading.textContent = title;
       panel.appendChild(heading);
       const list = document.createElement("div");
       list.className = "programme-untimed-list";
-      untimed.forEach((session) => list.appendChild(makeSessionCard(session, categoriesById, false)));
+      sessions.forEach((session) => list.appendChild(makeSessionCard(session, categoriesById, false)));
       panel.appendChild(list);
     }
+    appendSessionList("Single-time entries", singleTime);
+    appendSessionList("Time to be confirmed", toBeConfirmed);
     return panel;
   }
 
   function renderProgramme(data) {
     const categoriesById = new Map(data.categories.map((category) => [category.id, category]));
     if (eventMeta && data.eventTitle && data.dateRange && data.dateRange.start && data.dateRange.end) {
-      eventMeta.textContent = `${data.eventTitle} · ${formatDate(data.dateRange.start, { day: "numeric", month: "long" })}–${formatDate(data.dateRange.end, { day: "numeric", month: "long", year: "numeric" })}`;
+      eventMeta.textContent = `${data.eventTitle} \u00b7 ${formatDate(data.dateRange.start, { day: "numeric", month: "long" })}\u2013${formatDate(data.dateRange.end, { day: "numeric", month: "long", year: "numeric" })}`;
     }
 
     app.replaceChildren(buildLegend(data.categories));
@@ -249,7 +276,7 @@
       button.setAttribute("aria-controls", `programme-panel-${index}`);
       button.setAttribute("aria-selected", index === 0 ? "true" : "false");
       button.tabIndex = index === 0 ? 0 : -1;
-      button.textContent = `${day.weekday} · ${formatDate(day.date, { day: "numeric", month: "short" })}`;
+      button.textContent = `${day.weekday} \u00b7 ${formatDate(day.date, { day: "numeric", month: "short" })}`;
       button.addEventListener("click", () => selectDay(index, false));
       button.addEventListener("keydown", (event) => {
         let next = index;
@@ -262,7 +289,7 @@
         selectDay(next, true);
       });
       tabs.appendChild(button);
-      const panel = buildDayPanel(day, index, categoriesById);
+      const panel = buildDayPanel(day, index, categoriesById, data.venue);
       panel.hidden = index !== 0;
       panels.appendChild(panel);
       dayPanels.push(panel);
