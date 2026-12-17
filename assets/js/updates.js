@@ -47,8 +47,8 @@
     const link = document.createElement("a");
     link.className = "latest-update-link";
     link.href = destination;
-    link.textContent = "Read more";
-    link.setAttribute("aria-label", `Read more: ${title}`);
+    link.textContent = "Go to update";
+    link.setAttribute("aria-label", `Go to update: ${title}`);
     if (/^https?:\/\//i.test(destination) && new URL(destination, window.location.href).origin !== window.location.origin) {
       link.target = "_blank";
       link.rel = "noopener noreferrer";
