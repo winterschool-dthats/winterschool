@@ -113,7 +113,7 @@
       "location": "venue",
       "sessions": [
         { "id": "fri-transferable-skills-1", "title": "Planning Dissemination and Communication activities", "startTime": "09:00", "endTime": "09:45", "category": "transferable-skills", "responsible": "accelopment" },
-        { "id": "fri-transferable-skills-2", "title": "Transferable skills. Topic TBD", "startTime": "09:45", "endTime": "10:30", "category": "transferable-skills", "responsible": "USTUTT" },
+        { "id": "fri-transferable-skills-2", "title": "Research management ", "startTime": "09:45", "endTime": "10:30", "category": "transferable-skills", "responsible": "accelopment" },
         { "id": "fri-coffee", "title": "Coffee break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals", "responsible": "All" },
         { "id": "fri-transferable-skills-3", "title": "Transferable skills. Topic TBD", "startTime": "10:50", "endTime": "11:35", "category": "transferable-skills", "responsible": "USTUTT" },
         { "id": "fri-transferable-skills-4", "title": "Transferable skills. Topic TBD", "startTime": "11:35", "endTime": "12:20", "category": "transferable-skills", "responsible": "USTUTT" },
