@@ -341,7 +341,7 @@ a:hover { color: #0e2946; }
 .latest-update-urgent-label { background: var(--winter-navy); color: #fff; }
 .latest-update-date { margin-bottom: .35rem; color: var(--winter-muted); font-size: .78rem; }
 .latest-update-title { margin: 0 0 .4rem; color: var(--winter-navy); font-size: 1rem; line-height: 1.4; }
-.latest-update-message { margin: 0 0 .55rem; color: var(--winter-ink); font-size: .9rem; line-height: 1.5; }
+.latest-update-message { margin: 0 0 .55rem; color: var(--winter-ink); font-size: .9rem; line-height: 1.5; white-space: pre-line; }
 .latest-update-link { margin-top: auto; color: var(--winter-navy); font-size: .85rem; font-weight: 700; text-decoration: underline; text-underline-offset: .15em; }
 .latest-update-link:hover, .latest-update-link:focus { color: #0e2946; }
 @media (max-width: 991.98px) {
