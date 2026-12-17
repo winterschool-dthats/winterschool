@@ -1,0 +1,26 @@
+{
+  "announcements": [
+    {
+      "id": "mercedes-museum-visit",
+      "date": "2026-12-17",
+      "title": "Mercedes Museum and Daimler Factory Excursion",
+      "message": "Museum visit is scheduled for day 3(3rd Feb 2027) from 14:00 to 17:00 AND daimler factory visit is scheduled for day 5(5th Feb 2027) from 14:00 to 15:15. Please make sure to be on time.",
+      "category": "Social Activities",
+      "link": "",
+      "active": true,
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "registration",
+      "date": "2026-12-16",
+      "title": "Registration is re-opened",
+      "message": "Registration is now open again for the winter school event.",
+      "category": "Registration",
+      "link": "",
+      "active": true,
+      "pinned": false,
+      "urgent": false
+    }
+  ]
+}

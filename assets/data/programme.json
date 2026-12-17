@@ -82,7 +82,8 @@
         { "id": "wed-industry-experts-1", "title": "Industry Experts Lecture", "startTime": "10:50", "endTime": "11:35", "category": "lectures", "responsible": "Daimler Trucks" },
         { "id": "wed-industry-experts-2", "title": "Industry Experts Lecture", "startTime": "11:35", "endTime": "12:20", "category": "lectures", "responsible": "Daimler Trucks" },
         { "id": "wed-lunch", "title": "Lunch break", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals", "responsible": "All" },
-        { "id": "wed-daimler-excursion", "title": "Excursion to Daimler Factory", "timeLabel": "TBD", "category": "excursions-social", "responsible": "All", "timingNote": "Excursion time is not yet confirmed." }
+        { "id": "fri-mercedes-museum", "title": "Mercedes Museum Visit", "startTime": "14:00", "endTime": "17:00", "category": "excursions-social", "responsible": "All" }
+        
       ]
     },
     {
@@ -117,8 +118,7 @@
         { "id": "fri-transferable-skills-3", "title": "Transferable skills. Topic TBD", "startTime": "10:50", "endTime": "11:35", "category": "transferable-skills", "responsible": "USTUTT" },
         { "id": "fri-transferable-skills-4", "title": "Transferable skills. Topic TBD", "startTime": "11:35", "endTime": "12:20", "category": "transferable-skills", "responsible": "USTUTT" },
         { "id": "fri-lunch", "title": "Lunch break", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals", "responsible": "All" },
-        { "id": "fri-museum-travel", "title": "Travel to Museum", "timeLabel": "TBD", "category": "excursions-social", "responsible": "All" },
-        { "id": "fri-mercedes-museum", "title": "Mercedes Museum Visit", "timeLabel": "TBD", "category": "excursions-social", "responsible": "All" }
+        { "id": "wed-daimler-excursion", "title": "Excursion to Daimler Factory", "startTime": "14:00", "endTime": "15:15", "category": "excursions-social", "responsible": "All", "timingNote": "Excursion time is not yet confirmed." }
       ]
     }
   ]

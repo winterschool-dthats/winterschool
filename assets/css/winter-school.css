@@ -288,3 +288,67 @@ a:hover { color: #0e2946; }
 @media (prefers-reduced-motion: reduce) {
   .registration-status { animation: none; }
 }
+
+.latest-updates-section {
+  padding: 2rem 0;
+  border-block: 1px solid var(--winter-border);
+  background: #edf5fb;
+}
+.latest-updates-heading {
+  margin-bottom: 1.15rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+.latest-updates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.latest-update-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--winter-border);
+  border-radius: .55rem;
+  background: #fff;
+  box-shadow: 0 .2rem .75rem rgba(23, 59, 99, .06);
+}
+.latest-update-card--urgent {
+  border-left: 4px solid var(--winter-navy);
+  background: #f7fbff;
+}
+.latest-update-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  margin-bottom: .45rem;
+}
+.latest-update-category,
+.latest-update-pinned,
+.latest-update-urgent-label {
+  display: inline-block;
+  padding: .18rem .5rem;
+  border-radius: 999px;
+  background: var(--winter-ice);
+  color: var(--winter-navy);
+  font-size: .68rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.latest-update-pinned { background: #e7eef5; }
+.latest-update-urgent-label { background: var(--winter-navy); color: #fff; }
+.latest-update-date { margin-bottom: .35rem; color: var(--winter-muted); font-size: .78rem; }
+.latest-update-title { margin: 0 0 .4rem; color: var(--winter-navy); font-size: 1rem; line-height: 1.4; }
+.latest-update-message { margin: 0 0 .55rem; color: var(--winter-ink); font-size: .9rem; line-height: 1.5; }
+.latest-update-link { margin-top: auto; color: var(--winter-navy); font-size: .85rem; font-weight: 700; text-decoration: underline; text-underline-offset: .15em; }
+.latest-update-link:hover, .latest-update-link:focus { color: #0e2946; }
+@media (max-width: 991.98px) {
+  .latest-updates-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 575.98px) {
+  .latest-updates-section { padding: 1.5rem 0; }
+  .latest-updates-grid { grid-template-columns: 1fr; gap: .7rem; }
+  .latest-update-card { padding: .9rem 1rem; }
+}
