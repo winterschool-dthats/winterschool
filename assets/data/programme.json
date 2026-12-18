@@ -98,7 +98,7 @@
         { "id": "thu-module-6-topic", "title": "H2 propulsion and storage in aviation. Technology module 6", "startTime": "10:50", "endTime": "11:35", "category": "technical-modules", "responsible": "AIRBUS" },
         { "id": "thu-module-6", "title": "Technology module 6", "startTime": "11:35", "endTime": "12:20", "category": "technical-modules", "responsible": "AIRBUS" },
         { "id": "thu-lunch", "title": "Lunch break", "startTime": "12:30", "endTime": "14:00", "category": "breaks-meals", "responsible": "All" },
-        { "id": "thu-argonne", "title": "High-fidelity modelling of carbon-less fuel injection and combustion (online)", "startTime": "14:00", "endTime": "14:45", "category": "technical-modules", "responsible": "ARGONNE" },
+        { "id": "thu-argonne", "title": "Topic TBD", "startTime": "14:00", "endTime": "14:45", "category": "technical-modules", "responsible": "Converge CFD" },
         { "id": "thu-problem-solving-1", "title": "Problem Solving Session", "startTime": "14:45", "endTime": "15:30", "category": "workshops-problem-solving", "responsible": "All" },
         { "id": "thu-coffee-pm", "title": "Coffee break", "startTime": "15:30", "endTime": "15:45", "category": "breaks-meals", "responsible": "All" },
         { "id": "thu-problem-solving-2", "title": "Problem Solving Session", "startTime": "15:45", "endTime": "16:30", "category": "workshops-problem-solving", "responsible": "All" },
@@ -112,9 +112,8 @@
       "heading": "Programme Day 5 (Friday, 05 February 2027)",
       "location": "venue",
       "sessions": [
-        { "id": "fri-transferable-skills-1", "title": "Planning Dissemination and Communication activities", "startTime": "09:00", "endTime": "09:45", "category": "transferable-skills", "responsible": "accelopment" },
-        { "id": "fri-transferable-skills-2", "title": "Research management ", "startTime": "09:45", "endTime": "10:30", "category": "transferable-skills", "responsible": "accelopment" },
-        { "id": "fri-coffee", "title": "Coffee break", "startTime": "10:30", "endTime": "10:50", "category": "breaks-meals", "responsible": "All" },
+        { "id": "fri-transferable-skills-1", "title": "Planning Dissemination and Communication activities", "startTime": "09:00", "endTime": "10:00", "category": "transferable-skills", "responsible": "accelopment" },
+        { "id": "fri-transferable-skills-2", "title": "Research management ", "startTime": "10:00", "endTime": "11:00", "category": "transferable-skills", "responsible": "accelopment" },
         { "id": "fri-lunch", "title": "Lunch break", "startTime": "11:00", "endTime": "12:30", "category": "breaks-meals", "responsible": "All" },
         { "id": "wed-daimler-travel", "title": "Travel to Daimler Factory", "startTime": "12:30", "endTime": "13:30", "category": "excursions-social", "responsible": "All"},
         { "id": "wed-daimler-tour", "title": "Tour of Daimler Factory", "startTime": "13:30", "endTime": "15:15", "category": "excursions-social", "responsible": "All"}
